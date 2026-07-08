@@ -11,12 +11,6 @@ def get_driver():
     driver.maximize_window()
     return driver
 
-
-
-
-
-
-
 class foodlog:
 
     def __init__(self,driver):
